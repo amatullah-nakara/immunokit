@@ -7,6 +7,7 @@ from matplotlib.patches import Circle, FancyBboxPatch, Rectangle, RegularPolygon
 from .constants import (
     BLUE, BROWN, DARK, GENS, GRAY, GREEN, HINGE, LGRAY, ORANGE, PURPLE, RED, TEAL, YEL,
 )
+from .draw_tce import chain_stack
 from .draw_utils import canvas, dna, lbl, membrane, order_caption, pill, scfv_vertical
 from .models import car_rows, design_rows
 
